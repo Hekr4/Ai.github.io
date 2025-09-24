@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Página web - Tu sitio</title>
+  <meta name="description" content="Página web simple creada por ChatGPT" />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#ff6b6b;--muted:#9aa4b2;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:linear-gradient(180deg,#071029 0%, #071a2a 100%);color:#e6eef6;line-height:1.4}
+    .container{max-width:1000px;margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#ffb86b);display:flex;align-items:center;justify-content:center;font-weight:700;color:#071022;font-size:20px}
+    h1{margin:0;font-size:clamp(20px,3vw,34px)}
+    p.lead{color:var(--muted);margin:8px 0 20px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px}
+    .card{background:var(--card);border-radius:14px;padding:18px;box-shadow:0 6px 18px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.02)}
+    nav a{color:var(--muted);text-decoration:none;margin-right:12px}
+    .hero{display:flex;flex-direction:column;gap:12px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#ffb86b);color:#071022;font-weight:700;text-decoration:none}
+    .features{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px}
+    .feature{background:var(--glass);padding:12px;border-radius:10px}
+    .contact label{display:block;color:var(--muted);font-size:13px;margin-bottom:6px}
+    .contact input,.contact textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit}
+    footer{margin-top:20px;color:var(--muted);font-size:13px;text-align:center}
+    @media (max-width:880px){.grid{grid-template-columns:1fr}.logo{width:56px;height:56px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">VV</div>
+      <div>
+        <h1>Tu página web</h1>
+        <p class="lead">Plantilla simple lista para personalizar — creada rápidamente.</p>
+      </div>
+    </header>
+
+    <nav style="margin-top:18px;margin-bottom:10px;">
+      <a href="#about">Inicio</a>
+      <a href="#features">Características</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+
+    <div class="grid">
+      <main class="card">
+        <section id="about" class="hero">
+          <h2>Bienvenido</h2>
+          <p>Esta es una página estática lista para usar. Puedes editar el texto, colores y las imágenes directamente en el archivo HTML.</p>
+          <a class="btn" href="#contact">Contáctame</a>
+
+          <div id="features" class="features">
+            <div class="feature">
+              <strong>Responsive</strong>
+              <div class="muted">Se adapta a móviles y escritorio.</div>
+            </div>
+            <div class="feature">
+              <strong>Fácil de editar</strong>
+              <div class="muted">Sólo HTML y CSS en un archivo.</div>
+            </div>
+            <div class="feature">
+              <strong>Secciones</strong>
+              <div class="muted">Agrega galería, formulario o blog.</div>
+            </div>
+            <div class="feature">
+              <strong>Hosting</strong>
+              <div class="muted">Sube a GitHub Pages o Netlify en 2 minutos.</div>
+            </div>
+          </div>
+        </section>
+
+        <hr style="border:none;height:1px;background:rgba(255,255,255,0.03);margin:18px 0">
+
+        <section id="gallery">
+          <h3>Galería</h3>
+          <p class="lead">Sustituye estas imágenes por las tuyas (usa &lt;img src="ruta" alt="..." /&gt;).</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <div style="flex:1 1 140px;background:rgba(255,255,255,0.03);height:100px;border-radius:8px;display:flex;align-items:center;justify-content:center">Imagen 1</div>
+            <div style="flex:1 1 140px;background:rgba(255,255,255,0.03);height:100px;border-radius:8px;display:flex;align-items:center;justify-content:center">Imagen 2</div>
+            <div style="flex:1 1 140px;background:rgba(255,255,255,0.03);height:100px;border-radius:8px;display:flex;align-items:center;justify-content:center">Imagen 3</div>
+          </div>
+        </section>
+
+      </main>
+
+      <aside class="card">
+        <div style="margin-bottom:12px">
+          <strong>Contacto rápido</strong>
+          <div style="color:var(--muted);font-size:13px">Deja tu mensaje y te respondo.</div>
+        </div>
+
+        <form id="contact" class="contact" onsubmit="event.preventDefault(); alert('Mensaje enviado (simulado)');">
+          <label for="name">Nombre</label>
+          <input id="name" placeholder="Tu nombre" />
+
+          <label for="email">Email</label>
+          <input id="email" placeholder="tu@email.com" />
+
+          <label for="message">Mensaje</label>
+          <textarea id="message" rows="4" placeholder="Escribe algo..."></textarea>
+
+          <div style="margin-top:10px;text-align:right"><button class="btn" type="submit">Enviar</button></div>
+        </form>
+
+        <hr style="border:none;height:1px;background:rgba(255,255,255,0.03);margin:16px 0">
+
+        <div>
+          <strong>Enlaces</strong>
+          <div style="margin-top:8px"><a href="#about">Sobre</a></div>
+          <div style="margin-top:6px"><a href="#gallery">Galería</a></div>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <div>© <span id="year"></span> Tu sitio • Hecho con ChatGPT</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
